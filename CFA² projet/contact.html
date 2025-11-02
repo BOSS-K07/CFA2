@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - CFA² Expertise Comptable</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container">
+            <nav class="main-nav">
+                <a href="index.html" class="logo">
+                    <img src="https://i.goopics.net/1dzgg3.png" alt="Logo CFA² Cabinet Comptable">
+                </a>
+                <ul class="nav-menu">
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link">Pour les Entreprises <i class="fas fa-chevron-down arrow-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="/grandes-entreprises/">Grandes Entreprises</a></li>
+                            <li><a href="pme.html">PME</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link">Pour les Indépendants <i class="fas fa-chevron-down arrow-down"></i></a>
+                         <ul class="dropdown-menu">
+                            <li><a href="/independants/">Freelances & Libéraux</a></li>
+                            <li><a href="/commercants-artisans/">Commerçants & Artisans</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="/particuliers/" class="nav-link">Particuliers</a></li>
+                    <li class="nav-item"><a href="le-cabinet.html" class="nav-link">Le Cabinet</a></li>
+                    <li class="nav-item"><a href="/ressources/" class="nav-link">Ressources</a></li>
+                </ul>
+                <div class="nav-right">
+                    <a href="contact.html" class="cta-button primary-cta">Prendre RDV</a>
+                    <div class="menu-toggle">
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-hero-title">Travaillons ensemble.</h1>
+                <p class="page-hero-subtitle">Posez-nous une question ou planifiez votre diagnostic gratuit de 30 minutes.</p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-layout">
+                    
+                    <div class="contact-form-wrapper">
+                        <h2 class="section-title">Envoyez-nous un message</h2>
+                        <form action="#" method="POST" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Nom complet</label>
+                                <input type="text" id="name" name="name" required autocomplete="name">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email professionnel</label>
+                                <input type="email" id="email" name="email" required autocomplete="email">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Téléphone</label>
+                                <input type="tel" id="phone" name="phone" autocomplete="tel">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Vous êtes...</label>
+                                <select id="subject" name="subject">
+                                    <option value="pme">Une PME</option>
+                                    <option value="independant">Un Indépendant / Freelance</option>
+                                    <option value="commercant">Un Commerçant / Artisan</option>
+                                    <option value="grande-entreprise">Une Grande Entreprise</option>
+                                    <option value="particulier">Un Particulier</option>
+                                    <option value="autre">Autre</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Votre message</label>
+                                <textarea id="message" name="message" rows="6" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="cta-button primary-cta">Envoyer le message</button>
+                        </form>
+                    </div>
+                    
+                    <div class="contact-info-wrapper">
+                        <h3>Nos Coordonnées</h3>
+                        <p>Contactez-nous directement ou venez nous rencontrer dans nos bureaux.</p>
+                        
+                        <div class="contact-info-list">
+                            <p><i class="fas fa-map-marker-alt"></i> 123 Rue de la Réussite<br>75001 Paris, France</p>
+                            <p><i class="fas fa-phone-alt"></i> <a href="tel:+33123456789">+33 1 23 45 67 89</a></p>
+                            <p><i class="fas fa-envelope"></i> <a href="mailto:contact@cfa2.com">contact@cfa2.com</a></p>
+                            <p><i class="fas fa-clock"></i> Lun - Ven : 9h00 - 18h00</p>
+                        </div>
+                        
+                        <div class="map-wrapper">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.991625693766!2d2.346740615674384!3d48.85837007928751!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e671e16f7336b9%3A0x40b82c3688c9460!2sParis%2C%20France!5e0!3m2!1sen!2sfr!4v1678886500000!5m2!1sen!2sfr" 
+                                width="600" 
+                                height="450" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer class="site-footer-main">
+        <div class="container">
+            </div>
+    </footer>
+        <script src="main.js" defer></script>
+</body>
+</html>
